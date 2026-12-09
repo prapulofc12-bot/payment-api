@@ -1,7 +1,7 @@
 from flask import Flask, jsonify, request
 
 app = Flask(__name__)
-VERSION = "1.0"
+VERSION = "2.0"
 
 
 @app.get("/")
